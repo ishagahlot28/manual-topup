@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Manual Topup - Submit Request</title>
+  </head>
+  <body>
+    <h1>Submit Top-Up Request</h1>
+    <form method="post" enctype="multipart/form-data">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit">Submit</button>
+    </form>
+    <p>Admin can update order status in Django Admin.</p>
+  </body>
+</html>
